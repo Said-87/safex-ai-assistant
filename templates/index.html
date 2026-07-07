@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SafeX AI Assistant</title>
+
+    <!-- Google Font -->
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+    <!-- Icons -->
+
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link
+            rel="stylesheet"
+            href="{{ url_for('static',filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- =========================
+             HEADER
+    ========================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-circle">
+
+                <i class="fa-solid fa-robot"></i>
+
+            </div>
+
+            <div>
+
+                <h2>SafeX AI Assistant</h2>
+
+                <p>Powered by <span class="dev">saidulamin.dev</span></p>
+
+            </div>
+
+        </div>
+
+        <div class="online">
+
+            <span></span>
+
+            Online
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+          QUICK ACTIONS
+    ========================== -->
+
+    <section class="quick-actions">
+
+        <button>
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+            Services
+
+        </button>
+
+        <button>
+
+            <i class="fa-solid fa-globe"></i>
+
+            Web Development
+
+        </button>
+
+        <button>
+
+            <i class="fa-solid fa-brain"></i>
+
+            AI
+
+        </button>
+
+        <button>
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            Cyber Security
+
+        </button>
+
+        <button>
+
+            <i class="fa-solid fa-phone"></i>
+
+            Contact
+
+        </button>
+
+    </section>
+
+
+
+    <!-- =========================
+           CHAT WINDOW
+    ========================== -->
+
+    <main
+            id="chat-box"
+            class="chat-window">
+
+        <!-- Bot Welcome -->
+
+        <div class="message bot">
+
+            <div class="avatar">
+
+                <i class="fa-solid fa-robot"></i>
+
+            </div>
+
+            <div class="content">
+
+                <div class="name">
+
+                    SafeX Assistant
+
+                </div>
+
+                <div class="bubble">
+
+                    Hello!
+
+                    <br><br>
+
+                    Welcome to SafeX Solutions.
+
+                    I'm your AI assistant.
+
+                    Ask me about:
+
+                    <ul>
+
+                        <li>Services</li>
+
+                        <li>Web Development</li>
+
+                        <li>AI Solutions</li>
+
+                        <li>Cybersecurity</li>
+
+                        <li>Contact Information</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="time">
+
+                    Today
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =========================
+            INPUT
+    ========================== -->
+
+    <footer>
+
+        <input
+                id="message"
+                type="text"
+                placeholder="Type your question...">
+
+        <button
+                id="send-btn">
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+        </button>
+
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static',filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,170 @@
+[
+    {
+        "category": "About",
+        "intent": "about_company",
+        "patterns": [
+            "What is SafeX?",
+            "Tell me about SafeX",
+            "Who are you?",
+            "About your company",
+            "Introduce SafeX"
+        ],
+        "answer": "SafeX Solutions is a technology company providing web development, AI solutions, cybersecurity, cloud services, digital marketing, branding, and IT consulting for businesses."
+    },
+
+    {
+        "category": "Services",
+        "intent": "services",
+        "patterns": [
+            "What services do you provide?",
+            "Services",
+            "What do you offer?",
+            "Your services",
+            "What can SafeX do?"
+        ],
+        "answer": "SafeX offers Web Development, AI Solutions, Cloud Services, Cybersecurity, Mobile App Development, Digital Marketing, Branding, IT Consulting, and Creative Media."
+    },
+
+    {
+        "category": "Web Development",
+        "intent": "web",
+        "patterns": [
+            "Do you build websites?",
+            "Website development",
+            "Can you build ecommerce websites?",
+            "Need a website",
+            "Custom website"
+        ],
+        "answer": "Yes. We develop responsive business websites, e-commerce platforms, portfolio websites, dashboards, and custom web applications."
+    },
+
+    {
+        "category": "Mobile Apps",
+        "intent": "mobile",
+        "patterns": [
+            "Do you build mobile apps?",
+            "Android development",
+            "iOS apps",
+            "App development",
+            "Mobile application"
+        ],
+        "answer": "Yes. SafeX develops Android, iOS, and cross-platform mobile applications for startups and businesses."
+    },
+
+    {
+        "category": "AI",
+        "intent": "ai",
+        "patterns": [
+            "Do you provide AI solutions?",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "AI chatbot",
+            "Automation"
+        ],
+        "answer": "SafeX provides AI-powered solutions including chatbots, automation systems, machine learning applications, and intelligent business solutions."
+    },
+
+    {
+        "category": "Cybersecurity",
+        "intent": "security",
+        "patterns": [
+            "Cybersecurity",
+            "Protect my business",
+            "Security services",
+            "Data protection",
+            "Cyber security"
+        ],
+        "answer": "SafeX offers cybersecurity assessments, vulnerability testing, data protection, and secure IT infrastructure."
+    },
+
+    {
+        "category": "Cloud",
+        "intent": "cloud",
+        "patterns": [
+            "Cloud services",
+            "Cloud migration",
+            "Cloud hosting",
+            "AWS",
+            "Azure"
+        ],
+        "answer": "We provide cloud migration, cloud deployment, scalable infrastructure, and cloud consulting services."
+    },
+
+    {
+        "category": "Digital Marketing",
+        "intent": "marketing",
+        "patterns": [
+            "Digital marketing",
+            "SEO",
+            "Facebook ads",
+            "Marketing services",
+            "Social media marketing"
+        ],
+        "answer": "SafeX provides SEO, social media marketing, paid advertising, branding strategies, and digital marketing campaigns."
+    },
+
+    {
+        "category": "Branding",
+        "intent": "branding",
+        "patterns": [
+            "Branding",
+            "Logo design",
+            "Graphic design",
+            "Brand identity",
+            "Creative services"
+        ],
+        "answer": "SafeX offers logo design, brand identity creation, marketing materials, and creative branding solutions."
+    },
+
+    {
+        "category": "Training",
+        "intent": "training",
+        "patterns": [
+            "Do you offer internships?",
+            "Training",
+            "Internship",
+            "Learning programs",
+            "Student opportunities"
+        ],
+        "answer": "Yes. SafeX offers internships, professional training, and skill development programs for students and fresh graduates."
+    },
+
+    {
+        "category": "Industries",
+        "intent": "industries",
+        "patterns": [
+            "Who are your clients?",
+            "Industries",
+            "Who do you work with?",
+            "Business sectors",
+            "Clients"
+        ],
+        "answer": "SafeX works with startups, educational institutions, healthcare organizations, retail businesses, and enterprises across multiple industries."
+    },
+
+    {
+        "category": "Support",
+        "intent": "support",
+        "patterns": [
+            "Customer support",
+            "Technical support",
+            "Need help",
+            "Support team",
+            "Help"
+        ],
+        "answer": "Our support team is available to assist clients with technical issues, project inquiries, and service-related questions."
+    },
+
+    {
+        "category": "Contact",
+        "intent": "contact",
+        "patterns": [
+            "Contact",
+            "Phone number",
+            "Email",
+            "Address",
+            "How can I contact you?"
+        ],
+        "answer": "You can contact SafeX via email at contact@safexsolutions.com or call +92-327-5781580. Our office is located in Islamabad, Pakistan."
+    }
+]
